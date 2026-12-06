@@ -1,0 +1,11 @@
+{
+  "domain": "shuifei",
+  "name": "家庭水费账单",
+  "version": "1.0.0",
+  "documentation": "https://github.com/anxia/shuifei",
+  "requirements": [],
+  "dependencies": [],
+  "codeowners": ["@anxia"],
+  "config_flow": false,
+  "iot_class": "cloud_polling"
+}
